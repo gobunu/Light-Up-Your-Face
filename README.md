@@ -19,7 +19,7 @@ Light Up Your Face: A Physically Consistent Dataset<br>and Diffusion Model for F
 </p>
 
 <p align="center">
-  <a href="https://gobunu.github.io/Light-Up-Your-Face/">
+  <a href="https://www.juegong.cn/Light-Up-Your-Face/">
     <img src="https://img.shields.io/endpoint.svg?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgobunu%2FLight-Up-Your-Face%2F5431cc9a1705c662ff846297d7cc988811b97553%2Fimages%2Flight_up_your_face_page_badge.json&cacheSeconds=300">
   </a>
   <a href="https://arxiv.org/abs/2602.04300">
